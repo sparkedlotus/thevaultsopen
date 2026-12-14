@@ -15,12 +15,11 @@ The following topics are not permitted on the server.
 - Sexual Violence
 - Real World Politics
 - Excessive Descriptions of Obscenity
-- Depictions of Mental Illness (type -mentalillness in #generalchat for more)
 
-4. **Managing Player Conflicts**
+3. **Managing Player Conflicts**
 Out of Character conflicts are inevitable. But they must be handled respectfully. In the event of an OOC Conflict, attempt to resolve it in DMs if you feel safe to. Otherwise #create-a-ticket and staff will attempt to assist with a resolution. Not all player conflicts will warrant a response, but for those that do, we will do our best to ensure an agreeable solution for all parties.
 
-5. **Duplicate Accounts**
+4. **Duplicate Accounts**
 You may only use one account and one set of characters per player. 
 
 6. **Extenuating Circumstances**
