@@ -8,7 +8,7 @@
 The Vaults Open is a place where people of all nationalities, religions, genders and orientations come together to enjoy Pathfinder Second Edition. Bigotry and disrespect are not tolerated. Out of Character Conflicts will be handled through a ticket with staff or off of server.
 
 2. **Age and Mature content**
-This is strictly an 18+ campaign. Similarly, all characters must be clearly depicted as adults for their age. This is a zero tolerance policy. Sexual content is limited under our Prohibited Topics. Generalized jokes and references, as well as brief mentions of the relations of the characters are acceptable. Anything else falls under our Prohibited Topics.
+This is strictly an 18+ campaign. Similarly, all characters must be clearly depicted as adults for their ancestry. This is a zero tolerance policy. Explicit sexual content is limited under our Prohibited Topics. Generalized jokes and references, as well as brief mentions of the relations of the characters are acceptable. Anything else falls under our Prohibited Topics.
 
 3. **Prohibited Topics**
 The following topics are not permitted on the server.
