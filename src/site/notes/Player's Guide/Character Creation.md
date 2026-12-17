@@ -37,5 +37,12 @@ The Vaults Open uses the Gradual Ability Boost rules as presented in the Gamemas
 
 When you’re ready to submit your character follow the instructions in #create-a-ticket. A private channel will open at the bottom of the channel list. You must submit a build link using Pathbuilder2e. If you are playing a character that uses a deity such as a Cleric, Champion, or some Archetypes, when building your character in Foundry, add a custom deity with the attributes listed in the Divine Codex. Direct any questions to #character-building. Once your ticket has been opened, a staff member will review your character sheet when available.
 
+### Backstory
+Your character must have a short backstory, no more than a couple paragraphs answering the following questions.
+
+1. Where are they from?
+2. How did they become a member of their class?
+3. How did they survive Vaultwake and arrive in Bastion Town?
+
 ## Level 3 Rebuilds
 While a character is 3rd-level or lower, you may submit a new character sheet. They  retain any experience gained, if any. Their existing gold and items remain unchanged if they have partaken in any session.
