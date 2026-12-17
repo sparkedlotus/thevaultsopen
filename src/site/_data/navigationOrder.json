@@ -1,6 +1,7 @@
 {
   "/": [
-    "Player's Guide"
+    "Player's Guide",
+    "Setting Guide"
   ],
   "/Player's Guide": [
     "Player Expectations",
@@ -9,5 +10,10 @@
     "Gameplay Sessions",
     "Downtime",
     "The Vaults Open Specific Rituals"
+  ],
+  "/Setting Guide": [
+    "Vaultwake",
+    "Bastion Town",
+    "Seiryuveil"
   ]
 }
