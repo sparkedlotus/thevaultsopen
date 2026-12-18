@@ -3,7 +3,6 @@
 ---
 
 ### Seiryuveil
-- **Planetary Body:** A massive tree sprawling hundreds of feet into the air
 - **Favored Deities:** Strillarus, Seiryu
 - **Common Ancestries:** Elves, Gnomes, Humans, Sylphs, Sprites, Yaksha
 - **Economy:** Rural subsistence farming, bartering between communities, sky fishing, taxes on the lower castes. 
