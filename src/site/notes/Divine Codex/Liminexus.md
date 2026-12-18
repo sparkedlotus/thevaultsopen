@@ -8,7 +8,7 @@ Born a warrior of the cosmos with a myriad of forms, Liminexus swore to protect 
 
 This cry is felt keenly in all who are forced into bodies they do not recognize, even those without the curse. 
 
- But, over the centuries, planar travel has become more difficult, culminating in a cosmic crisis. Now, planar travel is impossible save for rumors. Many believe it means Liminexus is succumbing, or has already succumbed, to their curse.
+ But, over the decades, planar travel has become more difficult, culminating in a cosmic crisis. Now, planar travel is impossible save for rumors. Many believe it means Liminexus is succumbing, or has already succumbed, to their curse.
 
 **Edicts:** Explore new places, reinvent yourself, learn new skills
 

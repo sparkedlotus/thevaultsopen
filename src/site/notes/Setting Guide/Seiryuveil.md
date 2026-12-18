@@ -9,7 +9,7 @@
 - **Common Values:** In the Treetops, honor the dead, respect tradition; Rootdwellers, be daring, fight injustice.  
 - **Common Classes:** Animists, Kineticists, Gunslingers, Inventors, Rogues
 
-Reaching up into the sky is a tree the size of a mountain, and intertwined with its roots lies a great slumbering colossal wyrm named [[Seiryu\|Seiryu]]. It breathes so slowly, many consider it to be dead. But with each exhale, hot sap pours from the bark, creating hazardous lava flows.
+Reaching up into the sky is a cherry tree the size of a mountain, and intertwined with its roots lies a great slumbering tor linnorm named [[Seiryu\|Seiryu]]. It breathes so slowly, and with each exhale, hot sap pours from the bark, creating hazardous lava flows. It was imprisoned there many centuries ago by the valiant [[Divine Codex/Xylema\|Xylema]], god of trees and bountiful harvests. 
 
 The people of Seiryuveil are accustomed to the strange environment and the blistering winds. In fact, they’ve adapted a method of farming known as sky fishing, to harvest food and water from the numerous creatures flying about the branches of the tree. Seiryuveil is so large that numerous villages dot treetops, and even the roots below. Those who live in the treetops have access to cleaner air and plentiful water. Those in the many caves surrounding the roots do not. The smog from the lava flows poisons their air, but fills the tree with nutrients so it may grow. The Treetoppers see themselves as above the Rootdwellers, and a caste system emerged. 
 
