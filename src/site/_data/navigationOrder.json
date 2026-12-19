@@ -1,7 +1,8 @@
 {
   "/": [
     "Player's Guide",
-    "Setting Guide"
+    "Setting Guide",
+    "Divine Codex"
   ],
   "/Player's Guide": [
     "Player Expectations",
@@ -9,11 +10,24 @@
     "Character Progression",
     "Gameplay Sessions",
     "Downtime",
-    "The Vaults Open Specific Rituals"
+    "Vaultwake Specific Rituals"
   ],
   "/Setting Guide": [
+    "Factions",
     "Vaultwake",
     "Bastion Town",
-    "Seiryuveil"
+    "Seiryuveil",
+    "Scrungle, Clockwork Metropolis",
+    "The Ashen Imperium"
+  ],
+  "/Setting Guide/Factions": [
+    "The Cults of Amykablyz"
+  ],
+  "/Divine Codex": [
+    "Amykablyz",
+    "Liminexus",
+    "Mortyxis",
+    "Strillarus",
+    "Vexylnukgh"
   ]
 }
