@@ -86,4 +86,4 @@ Quarter lead into the Vault from whence the gears of Scrungle came, to the hidde
 nightmare realm of Vexylnukgh themself, or to other, stranger climes known only  
 to the technarchs.
 
-by Alas
+by Alas!

@@ -56,3 +56,5 @@ additional abilities.
 Vexylnukgh Speed 70 feet, fly 70 feet, ignore difficult terrain and greater  
 difficult terrain. Melee 1A gauntlet (reach 15 feet), damage 6d6+6 bludgeoning,  
 Ranged 1 A shard of molten metal (range 120 feet), Damage 6d6+3 fire
+
+by Alas!
