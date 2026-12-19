@@ -23,13 +23,13 @@ Spells have special entries: In Library, and Approved. Approved spells are those
 If a character option or item has been reprinted identically whether in name or function, the remastered version must be used. In the case where legacy options are no longer functional from referencing outdated material, they can no longer be used. If a legacy option has not been reprinted in any way, then it may be used until further notice.
 
 ## Variant Rules
-The Vaults Open uses the Free Archetype variant rule as well as Gradual Ability Boost (Legacy). 
+Vaultwake uses the Free Archetype variant rule as well as Gradual Ability Boost (Legacy). 
 
 ### Free Archetype
-Every character gains an additional feat at 2nd level and every even level thereafter. This additional feat may only be spent for archetype feats. Specific to The Vaults Open, if an archetype begins at level 4 or 6, you may take that dedication feat without meeting the feat requirements for the archetype you took at level 2. If you wish to take a 3rd archetype afterwards, you must meet the feat requirements for both of your preexisting archetypes.
+Every character gains an additional feat at 2nd level and every even level thereafter. This additional feat may only be spent for archetype feats. Specific to Vaultwake, if an archetype begins at level 4 or 6, you may take that dedication feat without meeting the feat requirements for the archetype you took at level 2. If you wish to take a 3rd archetype afterwards, you must meet the feat requirements for both of your preexisting archetypes.
 
 ### Gradual Ability Boost (Legacy)
-The Vaults Open uses the Gradual Ability Boost rules as presented in the Gamemastery Guide. The rules are listed here for convenience. 
+Vaultwake uses the Gradual Ability Boost rules as presented in the Gamemastery Guide. The rules are listed here for convenience. 
 
 "In this variant, a character gains ability boosts more gradually as they level up, rather than receiving four ability boosts at 5th, 10th, 15th, and 20th levels. Each character gains one ability boost when they reach each of 2nd, 3rd, 4th, and 5th levels. These are collectively a single set of ability boosts, so a character can’t boost the same ability score more than once per set; players can put a dot next to each boosted ability score or otherwise mark it to keep track. PCs also receive an ability boost at 7th, 8th, 9th, and 10th level (a second set); at 12th, 13th, 14th, and 15th level (a third set); and at 17th, 18th, 19th, and 20th level (the fourth and final set)."
 
