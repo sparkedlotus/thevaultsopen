@@ -2,17 +2,17 @@
 {"dg-publish":true,"permalink":"/setting-guide/scrungle-clockwork-metropolis/","dg-note-properties":{}}
 ---
 
-**Favored Deities:** Vexylnukgh  
-**Common Ancestries:** Goblins, Hobgoblins, Bugbears, Gremlins, Automatons  
-**Economy:** Mining, Ironworking, and Engineering-based Guilds; all Scrunglers are  
+- **Favored Deities:** Vexylnukgh  
+- **Common Ancestries:** Goblins, Hobgoblins, Bugbears, Gremlins, Automatons  
+- **Economy:** Mining, Ironworking, and Engineering-based Guilds; all Scrunglers are  
 technically "for hire" as tradesmen in a sort of a mass gig economy wherein you  
 can be rented for various periods of time for various rates based on the will of  
 the technarchs, priesthood, and guilds.  
-**Common Values:** Knowledge is paramount. Curiosity is good. Obsession is a  
+- **Common Values:** Knowledge is paramount. Curiosity is good. Obsession is a  
 virtue. Knowing how a thing breaks is as important is knowing how it works. A  
 person is also a thing and knowing how to break or fix them is as important as  
 knowing how to fix or break anything else.  
-**Common Classes:** Alchemist, Cleric, Gunslinger, Inventor, Investigator, Rogue,  
+- **Common Classes:** Alchemist, Cleric, Gunslinger, Inventor, Investigator, Rogue,  
 Runesmith, Thaumaturge
 
 When [[Divine Codex/Vexylnukgh\|Vexylnukgh]], Fae deity of Recurring Nightmares, found themselves drawn from  
