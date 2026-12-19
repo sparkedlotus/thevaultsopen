@@ -57,7 +57,7 @@ Many times the best roleplay puts characters at odds with each other. Sometimes 
 
 ## Gameplay Guidelines
 
-**1. Metagaming**
+1. **Metagaming**
 
 Metagaming comes in two major forms; Constructive, and Disruptive. 
 
@@ -67,15 +67,15 @@ Disruptive Metagaming includes; demanding other players act in specific ways, lo
 
 Constructive metagaming is allowed and encouraged, especially in the case of engaging in the material a GM has prepared. Disruptive metagaming is unacceptable.
 
-**2. Consistency**
+2. **Consistency**
 
 If you are scheduled for a game, you are expected to show up or give notice to the GM as soon as you know you won't make it. Life happens, so absences are acceptable. However, avoid doing it too often, and communicate your circumstances where possible. If you level up in between signing up for a game and the day of the game, you must inform your GM.
 
-**3. Turn Length**
+3. **Turn Length**
 
 Plan your turns ahead of time. If the encounter significantly changes immediately before your turn, a slightly longer time is acceptable. Typically, your turn should not exceed two minutes to resolve.
 
-**4. Acting in Character**
+4. **Acting in Character**
 
 When possible, you should be taking the actions that make the most sense for your character. However, if "it's what my character would do" would be disruptive to the game, exercise Constructive Metagaming instead and ensure a positive gaming experience for the others at the table.
 
