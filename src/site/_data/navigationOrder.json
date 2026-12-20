@@ -2,7 +2,8 @@
   "/": [
     "Player's Guide",
     "Setting Guide",
-    "Divine Codex"
+    "Divine Codex",
+    "Game Master's Guide"
   ],
   "/Player's Guide": [
     "Player Expectations",
@@ -29,5 +30,10 @@
     "Mortyxis",
     "Strillarus",
     "Vexylnukgh"
+  ],
+  "/Game Master's Guide": [
+    "Game Master Expectations",
+    "Game Master Roles",
+    "Adventure Guidelines"
   ]
 }
