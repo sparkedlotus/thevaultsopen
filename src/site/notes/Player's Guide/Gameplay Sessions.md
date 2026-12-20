@@ -12,5 +12,5 @@ All sessions require a microphone and a device capable of running Foundry VTT. F
 Missions are extended sessions that can last from 3 to 4 hours. They typically feature multiple combat encounters, hazards and scenarios of varying difficulties. They can take place in a variety of environments.
 ### Patrols
 A short foray into the field meant for 1st-level characters. Patrols feature one combat encounter and should last no more than a single hour. Patrols are usually meant to deal with small threats in and around Bastion Town. 
-### Sagas
-Sagas are a collection of connected missions no more than 3 sessions long. These offer GMs and players the opportunity to invest in extended stories beyond a single session.
+### Chronicles (Coming Soon)
+Chronicles are a collection of connected missions no more than 3 sessions long. These offer GMs and players the opportunity to invest in extended stories beyond a single session.

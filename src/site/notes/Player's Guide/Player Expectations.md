@@ -91,6 +91,6 @@ Following the rules as written is following the rules to the exact letter.
 
 Following rules as intended is interpreting the developers intent behind the rules.
 
-**Rules as The Vaults Open**
+**Rules as Vaultwake**
 
-Overly relying on one or the other paradigm can lead to a negative player experience. TVO trends towards a rules as written interpretation. However, significant exceptions will be listed in #rulings-and-faq. Additionally, GMs are encouraged to rule in favor of the players when the rules are in question. However, in cases where player behavior is deemed to be cheesy or otherwise contributing to a negative experience for others at the table, then the rules as written will be strictly enforced.
+Overly relying on one or the other paradigm can lead to a negative player experience. Vaultwake trends towards a rules as written interpretation. However, significant exceptions will be listed in #rulings-and-faq. Additionally, GMs are encouraged to rule in favor of the players when the rules are in question. However, in cases where player behavior is deemed to be cheesy or otherwise contributing to a negative experience for others at the table, then the rules as written will be strictly enforced.
