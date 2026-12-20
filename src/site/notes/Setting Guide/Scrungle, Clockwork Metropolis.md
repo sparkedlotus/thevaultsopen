@@ -15,7 +15,7 @@ knowing how to fix or break anything else.
 - **Common Classes:** Alchemist, Cleric, Gunslinger, Inventor, Investigator, Rogue,  
 Runesmith, Thaumaturge
 
-When [[Divine Codex/Vexylnukgh\|Vexylnukgh]], Fae deity of Recurring Nightmares, found themselves drawn from  
+When [[Divine Codex/Vexylnukgh, of Recurring Nightmares\|Vexylnukgh]], Fae deity of Recurring Nightmares, found themselves drawn from  
 their otherworldly abode to one of [[Divine Codex/Zansheek\|Zansheek's]] workshops in ages long past; they found  
 themselves subjected to an inescapable obsession with the strange metal  
 contraptions that seemed to spring from the earth near the vault. Calculating  
