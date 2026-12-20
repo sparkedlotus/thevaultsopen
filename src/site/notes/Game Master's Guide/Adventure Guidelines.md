@@ -40,3 +40,10 @@ Missions are 3-4 hour long adventures. They can feature a variety of noncombat a
 1. You are given 240 xp worth for balancing purposes. This may be spent on a maximum number of 4 encounters, with a maximum difficulty of Moderate (see table 10-1: Encounter Budget). https://2e.aonprd.com/Rules.aspx?ID=2716&Redirected=1 Severe encounters are not allowed unless the Danger Zone adjustment is used (see below).
 2. If designed for a party of 5 or 6, you have a budget of 300 or 360 xp respectively. This does not affect the xp earned by the party which is always 250 xp per player. 
 3. Currently Missions are conducted within the area immediately surrounding Bastion Town, as well as any coastal villages found by our access to the sea from the river. 
+
+## Danger Zone
+Some missions take place in particularly dangerous areas. These are known as Danger Zones. Any adventure aside from Patrols may take place in a Danger Zone. These come with the following additional rules:
+1. Danger Zone adventures must be clearly specified as such to players. 
+2. Danger Zone adventures award 20% more gp worth of rewards.
+3. Danger Zone adventures receive an additional 40 xp for a 4 player adventure. This additional xp may be used on hazards between encounters, or on turning one encounter into a Severe encounter (budget of 120 xp). 
+4. For adventures designed for 5 players, gain an additional 50 xp instead. For adventures designed for 6 players, gain an additional 60 xp instead. This additional XP may be spent in the same way as listed above, except the Severe encounter budget is 150xp, and 180xp respectively. 
