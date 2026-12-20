@@ -39,4 +39,4 @@ You may run games whenever you choose. So long as you have an approved adventure
 
 6. **Continuity**
 
-Most games in Vaultwake are designed to be self contained one shots. However, Game Masters may pitch sagas of up to three missions with a connected story. Regardless, all sessions must follow established setting lore. Additionally, there will be frequent events constructing a greater narrative. These events will provide additional context for adventures should game masters wish to take advantage of them.
+Most games in Vaultwake are designed to be self contained one shots. All sessions must follow established setting lore. Additionally, there will be frequent events constructing a greater narrative. These events will provide additional context for adventures should game masters wish to take advantage of them. Additionally, connected Missions called Chronicles will be coming soon. 
