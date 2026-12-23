@@ -86,4 +86,6 @@ Quarter lead into the Vault from whence the gears of Scrungle came, to the hidde
 nightmare realm of Vexylnukgh themself, or to other, stranger climes known only  
 to the technarchs.
 
+In a particularly cruel twist of fate, reminiscent of the grease between the gears of everything in Scrungle, when the vaults opened, oozes shambled across the walls of the canyons, sparing only the scrappiest of goblin kind.
+
 by Alas!

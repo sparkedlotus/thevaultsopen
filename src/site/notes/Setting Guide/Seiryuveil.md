@@ -15,6 +15,6 @@ The people of Seiryuveil's central tree are accustomed to the strange environmen
 
  Twelve years Prior to Vaultwake, the Hellknight Orders came for their resources. Hellknight occupation cared not for any social status, they wanted everything. Some took upon themselves the mantle of freedom fighter. For many in the roots, these raids became their primary source of income. Regardless of their origin, the people of Seiryuveil are strongly spiritual and will defend their way of life to the last.
 
-When Vaultwake came for Seiryuveil, it came in the form of an onslaught of dragons. The very sky which they made their lifeblood became their doom. Regardless of origin, whether treetopper, hellknight, or rootdweller, Vaultwake came for them all, leading many refugees fleeing for safer shelter. The few who remain live their lives in secrecy, spending time in small hideaways to escape from the draconic raids. 
+When Vaultwake came for Seiryuveil, it came in the form of an onslaught of celestials. The very sky which they made their lifeblood became their doom. Regardless of origin, whether treetopper, hellknight, or rootdweller, Vaultwake came for them all, leading many refugees fleeing for safer shelter. The few who remain live their lives in secrecy, spending time in small hideaways to escape from the celestial raids. The question on everyone’s mind: “why?”
 
 by Allie
