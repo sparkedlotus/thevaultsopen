@@ -26,4 +26,4 @@ And so he returned to his iron throne in Hell, satisfied with his lot in life, c
 
 **Alternate Domains:** wealth
 
-**Cleric Spells:** 1st: connective current, 4th: containment, 7th: contingency
+**Cleric Spells:** 1st: connective current, 3rd: slow, 4th: containment
