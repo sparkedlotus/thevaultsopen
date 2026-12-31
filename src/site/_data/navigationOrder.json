@@ -11,25 +11,34 @@
     "Character Progression",
     "Gameplay Sessions",
     "Downtime",
-    "Vaultwake Specific Rituals"
+    "Vaultwake Specific Rituals",
+    "Vaultwake Creative Works Policy"
   ],
   "/Setting Guide": [
     "Factions",
     "Vaultwake",
     "Bastion Town",
-    "Seiryuveil",
     "Scrungle, Clockwork Metropolis",
+    "Seiryuveil",
     "The Ashen Imperium"
   ],
   "/Setting Guide/Factions": [
-    "The Cults of Amykablyz"
+    "The Cults of Amykablyz",
+    "The Forsaken"
   ],
   "/Divine Codex": [
     "Amykablyz",
+    "Baelthar",
+    "Benthassa",
+    "Heldwyn",
     "Liminexus",
     "Mortyxis",
     "Strillarus",
-    "Vexylnukgh"
+    "Seiryu",
+    "Vexylnukgh, of Recurring Nightmares",
+    "Xylema",
+    "Ygdratha",
+    "Zansheek"
   ],
   "/Game Master's Guide": [
     "Game Master Expectations",
