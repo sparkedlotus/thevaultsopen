@@ -42,9 +42,9 @@ creation, being satisfied that you have enough
 **Divine Attribute:** Dexterity or Intelligence
 **Divine Font:** harm  
 **Divine Sanctification:** none  
-**Divine Skill:** Craft  
+**Divine Skill:** Crafting  
 **Domains:** change, dreams, knowledge, passion  
-**Favored Weapon:** Gauntlet
+**Favored Weapon:** gauntlet
 **Cleric Spells:** 1st: Quick Sort, 4th: Implement of Destruction, 5th: Inevitable  
 Disaster  
 
