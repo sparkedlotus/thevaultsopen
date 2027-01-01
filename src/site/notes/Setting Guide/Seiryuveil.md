@@ -2,7 +2,6 @@
 {"dg-publish":true,"permalink":"/setting-guide/seiryuveil/","dg-note-properties":{}}
 ---
 
-### Seiryuveil
 - **Favored Deities:** Strillarus, Seiryu, Xylema
 - **Common Ancestries:** Elves, Gnomes, Humans, Sylphs, Sprites, Yaksha
 - **Economy:** Rural subsistence farming, bartering between communities, sky fishing, taxes on the lower castes. 
