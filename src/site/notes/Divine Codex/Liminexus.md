@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/divine-codex/liminexus/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/divine-codex/liminexus/","dg-note-properties":{"aliases":["Liiminexus'"]}}
 ---
 
 Residing in the space between planes of existence, Liminexus' solitary realm is bathed in eternal lunar light. In order to visit another plane, one must first step through Liminexus's domain.
