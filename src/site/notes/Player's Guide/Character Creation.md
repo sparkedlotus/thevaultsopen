@@ -43,6 +43,7 @@ Your character must have a short backstory, no more than a couple paragraphs ans
 1. Where are they from?
 2. How did they become a member of their class?
 3. How did they survive Vaultwake and arrive in Bastion Town?
+4. Why do they want to explore the vaults as a member of Bastion Town?
 
 ## Level 3 Rebuilds
 While a character is 3rd-level or lower, you may submit a new character sheet. They  retain any experience gained, if any. Their existing gold and items remain unchanged if they have partaken in any session.
