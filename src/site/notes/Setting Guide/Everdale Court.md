@@ -2,10 +2,10 @@
 {"dg-publish":true,"permalink":"/setting-guide/everdale-court/","dg-note-properties":{}}
 ---
 
-- **Favored Deities:** 
+- **Favored Deities:** Seravelle
 - **Common Ancestries:** Gnome, Leshy, Centaur, Faun, Nymph, Gremlin, Yaksha
-- **Economy:** 
-- **Common Values:** 
+- **Economy:** subsistence on a particularly fertile woodland
+- **Common Values:** keep a promise, maintain the sanctity of nature, find the way back to the firstworld
 - **Common Classes:** Animists, Bards, Druids, Kineticists, Sorcerors, Summoners, Witches
 
 Hidden deep in a dark wooded forests lurks a region where the barrier between the First World and the Universe wore thin. As a result, with fey circles aplenty, they began migrating in droves to the forest they would soon call home. It was a chaotic first century, as many fey lords clamored for control. Eventually after many battles were fought, the various families assembled into Everdale Court, the first known court in the Universe. They lived prosperously for a time. But then one day, the fey circles began to rot. 
